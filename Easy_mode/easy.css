@@ -1,0 +1,93 @@
+@import url('https://fonts.cdnfonts.com/css/brick-sans');
+
+:root {
+    --primary: #FFF1E4;
+    --secondary: #FFD6DC;
+    --tertiary: #EDBECA;
+    --last: #CB7087;
+    --main: #92745B;
+}
+
+
+* {
+    font-family: "Brick Sans", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+.background {
+    background-color: var(--primary);
+    height: 100vh;
+    padding-top: 1px;
+}
+.home {
+    display: flex;
+    color: var(--last);
+    font-size: 40px;
+    justify-content: flex-end;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.link {
+    text-decoration: none;
+}
+.title {
+    color: var(--last);
+    text-align: center;
+    font-size: 45px;
+    margin-top: 3%;
+}
+.display {
+    color: var(--main);
+    font-size: 30px;
+    text-align: center;
+    margin-top: .5em;
+    margin-bottom: 1em;
+}
+.hide {
+    display: none;
+}
+.container {
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5px;
+    max-width: 390px;
+}
+.tile {
+    border: 2px solid var(--last);
+    border-radius: 10px;
+    min-width: 0;
+    aspect-ratio: 1/1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    cursor: pointer;
+}
+.playerX {
+    color: var(--last);
+}
+.playerO {
+    color: var(--tertiary);
+}
+.controls {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1em;
+}
+#reset {
+    background-color: var(--secondary);
+    color: var(--last);
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}

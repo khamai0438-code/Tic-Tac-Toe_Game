@@ -1,0 +1,52 @@
+@import url('https://fonts.cdnfonts.com/css/brick-sans');
+
+:root {
+    --primary: #FFF1E4;
+    --secondary: #FFD6DC;
+    --tertiary: #EDBECA;
+    --last: #CB7087;
+    --main: #92745B;
+}
+
+
+* {
+    font-family: "Brick Sans", sans-serif;
+    background-color: var(--primary);
+}
+
+.background {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 90vh;
+}
+.title {
+    font-size: 50px;
+    text-align: center;
+    color: var(--last);
+}
+.display {
+    text-align: center;
+    margin-top: -50px;
+    font-size: 30px;
+    color: var(--main);
+}
+.container {
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+}
+.container button {
+    width: 130px;
+    height: 60px;
+    font-size: 25px;
+    color: var(--last);
+    border: 3px solid var(--last);
+    border-radius: 8px;
+    cursor: pointer;
+}
+.container button:hover {
+    background-color: var(--last);
+    color: var(--primary);
+}
